@@ -1,7 +1,5 @@
-<<<<<<< HEAD
-# Job-Learner
-=======
 # JOB-LEARNER
+
 JOB-LEARNER is a Smart India Hackathon student platform that lays the foundation for AI-powered career and learning guidance. Stage 1 delivers a polished landing page, student accounts, secure authentication, PostgreSQL persistence, profile editing, and a protected student dashboard.
 
 Stage 2 adds college-to-branch management, official curricula (semesters and subjects), a student curriculum view, and role-protected administration.
@@ -39,7 +37,7 @@ Stage 2 adds college-to-branch management, official curricula (semesters and sub
    openssl rand -base64 32
    ```
 
-4. Create and seed the schema.xyz:
+4. Create and seed the schema:
 
    ```bash
    npm run db:schema
@@ -81,4 +79,3 @@ UPDATE users SET role = 'admin' WHERE email = 'your-admin-email@example.com';
 ```
 
 Sign out and back in, then visit `/admin`. Admins can manage colleges, associate branches with colleges, and add curriculum subjects. The student curriculum at `/curriculum` is always selected from the student's own college and branch.
->>>>>>> 01dbb15 (initial commit)
